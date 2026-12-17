@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.15.20260508"
+  version: "0.4.15.20261216"
 
 package:
   name: types-colorama
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-colorama/types_colorama-${{ version }}.tar.gz
-  sha256: 3a8916039e57452bd21f57e674e1f221ca9e4f319893c5e3bbd37b845c27d8e6
+  sha256: adc5c63dc3942cc4b45cdae832b87f25ec629998660937316e73321b0d7c20bb
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script:
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check
